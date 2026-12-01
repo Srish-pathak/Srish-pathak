@@ -1,10 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,35:302b63,70:6c5ce7,100:00d2a8&height=300&section=header&text=Srishti%20Pathak&fontSize=66&fontColor=ffffff&stroke=00d2a8&strokeWidth=2&fontAlignY=36&desc=%F0%9F%9A%80%20Mission%20Control%3A%20AI%20%C2%B7%20Full%20Stack%20%C2%B7%20Cybersecurity&descSize=20&descAlignY=58&animation=twinkling" width="100%" alt="Srishti Pathak"/>
+<h1 align="center">Srishti Pathak</h1>
 
-<h2 align="center">✦ ˚ ｡ ⋆ ✧ ˖ ° &nbsp;🌌&nbsp; ° ˖ ✧ ⋆ ｡ ˚ ✦</h2>
+<p align="center"><b>AI/ML Engineer &nbsp;·&nbsp; Full Stack Developer &nbsp;·&nbsp; Cybersecurity Researcher</b></p>
 
-<h3 align="center">🧑‍🚀 AI/ML Engineer · Full Stack Developer · Cybersecurity Researcher</h3>
-
-<p align="center"><b>🛰️ R&D Intern @ IIT BHU</b> &nbsp;|&nbsp; 📍 Launch site: Patna, India 🇮🇳</p>
+<p align="center">R&D Intern @ IIT BHU &nbsp;·&nbsp; Patna, India</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=00D2A8&center=true&vCenter=true&width=700&height=40&lines=Building+intelligent+systems+%F0%9F%A4%96;Breaking+them+ethically+%F0%9F%95%B5%EF%B8%8F%E2%80%8D%E2%99%80%EF%B8%8F;Securing+them+for+good+%F0%9F%94%90;Best+ideas+arrive+at+2+AM+%F0%9F%8C%99;Houston%2C+we+have+a+commit+%F0%9F%9A%80" alt="typing" />
@@ -239,8 +237,4 @@ Fun fact #3: yes, I did say "one last commit".
 <p align="center">
   <i>"Somewhere, something incredible is waiting to be known."</i> 🌠
 </p>
-
-<h2 align="center">✦ ˚ ｡ ⋆ ✧ ˖ ° &nbsp;🚀&nbsp; ° ˖ ✧ ⋆ ｡ ˚ ✦</h2>
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00d2a8,50:6c5ce7,100:0f0c29&height=160&section=footer&animation=twinkling" width="100%" alt=""/>
 
