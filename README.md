@@ -98,19 +98,6 @@ Hey, I'm **Srishti** — an R&D Intern at **IIT BHU**, based in **Patna**. I bui
   <code>Python</code> <code>C++</code> <code>Java</code> <code>JavaScript</code> <code>TypeScript</code> <code>Dart</code> <code>React</code> <code>Flutter</code> <code>Node.js</code> <code>FastAPI</code> <code>PyTorch</code> <code>MongoDB</code> <code>Firebase</code> <code>Supabase</code> <code>Docker</code> <code>Linux</code> <code>Git</code>
 </p>
 
----
-
-### ⚡ Live Activity & Contribution Pulse
-
-<div align="center">
-  <img src="https://streak-demolab.vercel.app/?user=SrishtiPathak&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SrishtiPathak&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="95%" />
-</div>
-
----
-
-<details>
 <summary><b>🔓 Classified: click to decrypt</b></summary>
 <br/>
 
