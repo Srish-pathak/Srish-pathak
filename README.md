@@ -25,30 +25,54 @@
 
 ---
 
-## 🌌 Transmission Received
+## 🛰️ Incoming Transmission
 
-I turn late-night shower thoughts into real projects. I work where **AI**, **full-stack development** and **security** collide, building products that are smart, polished and hard to break.
+```text
+╔══════════════════════════════════════════════════════════════╗
+║  📡 SIGNAL LOCKED ............................ [ 100% ]      ║
+║  🧑‍🚀 CALLSIGN ................................ srishti.exe   ║
+║  🌍 ORIGIN ................................... Patna, IN     ║
+║  🛰️ STATION .................................. IIT BHU R&D   ║
+║  🎯 OBJECTIVE ................................ smart · safe  ║
+║                                              · unbreakable   ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
+> 💭 *I turn late-night shower thoughts into real projects. I work where **AI**, **full-stack development** and **security** collide, building products that are smart, polished and hard to break.*
+
+---
+
+## 🌠 The Mission Loop
 
 ```text
         .   *    ✦        .    🛰️     *        .
    ✦        .        🪐          .        ✦
  .      *       🚀 ──────────────►     .      *
 
-   build it → break it → secure it → ship it → repeat
+        ┌─────────┐   ┌─────────┐   ┌─────────┐
+        │  BUILD  │──►│  BREAK  │──►│ SECURE  │
+        │   🛠️    │   │   💥    │   │   🔐    │
+        └─────────┘   └─────────┘   └────┬────┘
+             ▲                           │
+             │        ┌─────────┐        │
+             └────────│  SHIP   │◄───────┘
+                      │   🚀    │
+                      └─────────┘
+                    ...then repeat. ♾️
 ```
 
 ---
 
 ## 🔭 Observatory: Currently Exploring
 
-| | Galaxy | Mission |
-|:-:|:--|:--|
-| 🧠 | **LLMs** | architecture, fine-tuning, prompt engineering |
-| 🔗 | **RAG** | context-aware, grounded AI systems |
-| 🤖 | **Agentic AI** | multi-agent, autonomous workflows |
-| 🔐 | **Offensive Security** | threat modelling, red teaming, secure design |
-| ☁️ | **Cloud & DevOps** | containers, CI/CD, scalable infrastructure |
-| 🏗️ | **System Design** | high-availability, distributed architectures |
+| | Galaxy | Mission | Fuel Level |
+|:-:|:--|:--|:--|
+| 🧠 | **LLMs** | architecture, fine-tuning, prompt engineering | `██████████░░` |
+| 🔗 | **RAG** | context-aware, grounded AI systems | `█████████░░░` |
+| 🤖 | **Agentic AI** | multi-agent, autonomous workflows | `█████████░░░` |
+| 🔐 | **Offensive Security** | threat modelling, red teaming, secure design | `████████░░░░` |
+| ☁️ | **Cloud & DevOps** | containers, CI/CD, scalable infrastructure | `███████░░░░░` |
+| 🏗️ | **System Design** | high-availability, distributed architectures | `███████░░░░░` |
 
 ---
 
@@ -58,6 +82,99 @@ I turn late-night shower thoughts into real projects. I work where **AI**, **ful
   <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,dart,react,flutter,html,css,nodejs,express,fastapi&theme=dark" /><br>
   <img src="https://skillicons.dev/icons?i=sklearn,pandas,numpy,opencv,pytorch,mongodb,firebase,supabase,git,linux,docker,postman&theme=dark" />
 </p>
+
+---
+
+## 🧑‍🚀 Crew Profile
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 Mind Mode
+```text
+> thinks_in     = [ systems, edge cases, threat models ]
+> debugs_with   = patience + chai ☕
+> peak_hours    = 2:00 AM 🌙
+> superpower    = connecting AI with security
+```
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 Flight Plan
+```text
+> short_term    = ship better AI products
+> mid_term      = go deep on offensive security
+> long_term     = build safe, trustworthy AI
+> always        = keep learning
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Featured Missions
+
+<table align="center">
+<tr>
+<td width="33%" valign="top">
+
+#### 🛰️ Mission 01
+**Your Project Name**
+<br>
+<sub>One line on what it does and why it's cool.</sub>
+<br><br>
+`Python` `FastAPI` `RAG`
+<br>
+🔗 [Launch →](https://github.com/Srish-pathak)
+
+</td>
+<td width="33%" valign="top">
+
+#### 🪐 Mission 02
+**Your Project Name**
+<br>
+<sub>One line on what it does and why it's cool.</sub>
+<br><br>
+`React` `Node.js` `MongoDB`
+<br>
+🔗 [Launch →](https://github.com/Srish-pathak)
+
+</td>
+<td width="33%" valign="top">
+
+#### 🔐 Mission 03
+**Your Project Name**
+<br>
+<sub>One line on what it does and why it's cool.</sub>
+<br><br>
+`Security` `Linux` `Docker`
+<br>
+🔗 [Launch →](https://github.com/Srish-pathak)
+
+</td>
+</tr>
+</table>
+
+> ✏️ *Swap the placeholder names, descriptions, tech tags and links above with your real projects.*
+
+---
+
+## 📜 Mission Log
+
+```text
+ 2026 ─── 🛰️  R&D Intern @ IIT BHU
+   │        └─ research meets real engineering
+   │
+   ├────── 🤖  Deep dive: LLMs, RAG, Agentic AI
+   │
+   ├────── 🔐  Leveling up in offensive security
+   │
+ ...  ─── 🌱  Your earlier milestones go here
+```
 
 ---
 
@@ -88,6 +205,45 @@ I turn late-night shower thoughts into real projects. I work where **AI**, **ful
   <code>AI/ML</code> · <code>LLMs & RAG</code> · <code>Agentic AI</code> · <code>React</code> · <code>Node.js</code> · <code>FastAPI</code> · <code>Flutter</code> · <code>Cybersecurity</code> · <code>Ethical Hacking</code> · <code>System Design</code> · <code>Linux</code> · <code>DSA</code> · <code>Research</code> · <code>Hackathons</code>
 </p>
 
-<p align="center"><i>"Somewhere, something incredible is waiting to be known."</i> 🌠</p>
+---
+
+## 🤝 Let's Collaborate
+
+```text
+$ ./open_to --list
+
+  ✔ AI / ML research & projects
+  ✔ Full-stack builds that need to ship
+  ✔ Security reviews & red-team ideas
+  ✔ Hackathons at unreasonable hours
+
+$ ./contact --signal
+  📡 Transmitting on all channels... pick one above ☝️
+```
+
+<details>
+<summary><b>🔓 Classified: click to decrypt</b></summary>
+<br>
+
+```text
+>>> ACCESS GRANTED <<<
+
+Fun fact #1: the best bugs are found at 2 AM.
+Fun fact #2: the worst bugs are also found at 2 AM.
+Fun fact #3: yes, I did say "one last commit".
+               It was not the last commit.  🚀
+```
+
+</details>
+
+---
+
+<p align="center">
+  <i>"Somewhere, something incredible is waiting to be known."</i> 🌠
+</p>
+
+<p align="center">
+  ✨ &nbsp; 🪐 &nbsp; ⭐ &nbsp; 🌙 &nbsp; 🛰️ &nbsp; ☄️ &nbsp; 🌌 &nbsp; 🚀 &nbsp; 🌠 &nbsp; ✨
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2a8,50:6c5ce7,100:0f0c29&height=120&section=footer" width="100%" alt=""/>
