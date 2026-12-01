@@ -1,8 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,75:6c5ce7,100:00d2a8&height=230&section=header&text=Srishti%20Pathak&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=%F0%9F%9A%80%20Mission%20Control%3A%20AI%20%C2%B7%20Full%20Stack%20%C2%B7%20Cybersecurity&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,35:302b63,70:6c5ce7,100:00d2a8&height=300&section=header&text=Srishti%20Pathak&fontSize=66&fontColor=ffffff&stroke=00d2a8&strokeWidth=2&fontAlignY=36&desc=%F0%9F%9A%80%20Mission%20Control%3A%20AI%20%C2%B7%20Full%20Stack%20%C2%B7%20Cybersecurity&descSize=20&descAlignY=58&animation=twinkling" width="100%" alt="Srishti Pathak"/>
 
-<p align="center">
-  ✨ &nbsp; 🪐 &nbsp; ⭐ &nbsp; 🌙 &nbsp; 🛰️ &nbsp; ☄️ &nbsp; 🌌 &nbsp; 🚀 &nbsp; 🌠 &nbsp; ✨
-</p>
+<h2 align="center">✦ ˚ ｡ ⋆ ✧ ˖ ° &nbsp;🌌&nbsp; ° ˖ ✧ ⋆ ｡ ˚ ✦</h2>
 
 <h3 align="center">🧑‍🚀 AI/ML Engineer · Full Stack Developer · Cybersecurity Researcher</h3>
 
@@ -242,8 +240,7 @@ Fun fact #3: yes, I did say "one last commit".
   <i>"Somewhere, something incredible is waiting to be known."</i> 🌠
 </p>
 
-<p align="center">
-  ✨ &nbsp; 🪐 &nbsp; ⭐ &nbsp; 🌙 &nbsp; 🛰️ &nbsp; ☄️ &nbsp; 🌌 &nbsp; 🚀 &nbsp; 🌠 &nbsp; ✨
-</p>
+<h2 align="center">✦ ˚ ｡ ⋆ ✧ ˖ ° &nbsp;🚀&nbsp; ° ˖ ✧ ⋆ ｡ ˚ ✦</h2>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2a8,50:6c5ce7,100:0f0c29&height=120&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00d2a8,50:6c5ce7,100:0f0c29&height=160&section=footer&animation=twinkling" width="100%" alt=""/>
+
