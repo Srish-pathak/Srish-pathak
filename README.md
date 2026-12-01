@@ -1,13 +1,15 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:302b63,50:6c5ce7,100:00d2a8&height=140&section=header" width="100%" alt=""/>
-
-<h1 align="center">Hi, I'm Srishti Pathak 👋</h1>
-
-<h3 align="center">AI/ML Engineer · Full Stack Developer · Cybersecurity Researcher</h3>
-
-<p align="center"><b>R&D Intern @ IIT BHU</b> &nbsp;|&nbsp; Patna, India 🇮🇳</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,75:6c5ce7,100:00d2a8&height=230&section=header&text=Srishti%20Pathak&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=%F0%9F%9A%80%20Mission%20Control%3A%20AI%20%C2%B7%20Full%20Stack%20%C2%B7%20Cybersecurity&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt=""/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=6C5CE7&center=true&vCenter=true&width=650&height=40&lines=I+build+intelligent+systems+%F0%9F%A4%96;I+break+them+ethically+%F0%9F%95%B5%EF%B8%8F%E2%80%8D%E2%99%80%EF%B8%8F;I+secure+them+for+good+%F0%9F%94%90;best+ideas+arrive+at+2+AM+%F0%9F%8C%99" alt="typing" />
+  ✨ &nbsp; 🪐 &nbsp; ⭐ &nbsp; 🌙 &nbsp; 🛰️ &nbsp; ☄️ &nbsp; 🌌 &nbsp; 🚀 &nbsp; 🌠 &nbsp; ✨
+</p>
+
+<h3 align="center">🧑‍🚀 AI/ML Engineer · Full Stack Developer · Cybersecurity Researcher</h3>
+
+<p align="center"><b>🛰️ R&D Intern @ IIT BHU</b> &nbsp;|&nbsp; 📍 Launch site: Patna, India 🇮🇳</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=00D2A8&center=true&vCenter=true&width=700&height=40&lines=Building+intelligent+systems+%F0%9F%A4%96;Breaking+them+ethically+%F0%9F%95%B5%EF%B8%8F%E2%80%8D%E2%99%80%EF%B8%8F;Securing+them+for+good+%F0%9F%94%90;Best+ideas+arrive+at+2+AM+%F0%9F%8C%99;Houston%2C+we+have+a+commit+%F0%9F%9A%80" alt="typing" />
 </p>
 
 <p align="center">
@@ -17,19 +19,29 @@
   <a href="https://leetcode.com/u/SrishtiPathak/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Srish-pathak&label=Space+Visitors&color=6c5ce7&style=for-the-badge" alt="visitors"/>
+</p>
+
 ---
 
-### 🌙 About me
+## 🌌 Transmission Received
 
-I turn late-night shower thoughts into real projects. I work where **AI**, **full-stack development** and **security** meet, building products that are smart, polished and hard to break.
+I turn late-night shower thoughts into real projects. I work where **AI**, **full-stack development** and **security** collide, building products that are smart, polished and hard to break.
 
 ```text
-build it → break it → secure it → ship it → repeat
+        .   *    ✦        .    🛰️     *        .
+   ✦        .        🪐          .        ✦
+ .      *       🚀 ──────────────►     .      *
+
+   build it → break it → secure it → ship it → repeat
 ```
 
-### 🔭 Currently exploring
+---
 
-| | Focus | What I'm doing |
+## 🔭 Observatory: Currently Exploring
+
+| | Galaxy | Mission |
 |:-:|:--|:--|
 | 🧠 | **LLMs** | architecture, fine-tuning, prompt engineering |
 | 🔗 | **RAG** | context-aware, grounded AI systems |
@@ -38,33 +50,44 @@ build it → break it → secure it → ship it → repeat
 | ☁️ | **Cloud & DevOps** | containers, CI/CD, scalable infrastructure |
 | 🏗️ | **System Design** | high-availability, distributed architectures |
 
-### 🧰 Tech stack
+---
+
+## 🧰 Spacecraft Toolkit
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,dart,react,flutter,html,css,nodejs,express,fastapi&theme=dark" /><br>
   <img src="https://skillicons.dev/icons?i=sklearn,pandas,numpy,opencv,pytorch,mongodb,firebase,supabase,git,linux,docker,postman&theme=dark" />
 </p>
 
-### 📊 Stats
+---
+
+## 📊 Flight Telemetry
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Srish-pathak&show_icons=true&theme=tokyonight&hide_border=true&title_color=00d2a8&icon_color=6c5ce7" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srish-pathak&layout=compact&theme=tokyonight&hide_border=true&title_color=00d2a8" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Srish-pathak&show_icons=true&theme=midnight-purple&hide_border=true&title_color=00d2a8&icon_color=6c5ce7&bg_color=0f0c29" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srish-pathak&layout=compact&theme=midnight-purple&hide_border=true&title_color=00d2a8&bg_color=0f0c29" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Srish-pathak&theme=midnight-purple&hide_border=true&background=0f0c29&ring=00d2a8&fire=6c5ce7&currStreakLabel=00d2a8" />
 </p>
 
 <p align="center">
   <a href="https://leetcode.com/u/SrishtiPathak/"><img src="https://leetcard.jacoblin.cool/SrishtiPathak?theme=dark&font=Fira+Code&ext=heatmap" /></a>
 </p>
 
-### 💬 Ask me about
-
-`AI/ML` · `LLMs & RAG` · `Agentic AI` · `React` · `Node.js` · `FastAPI` · `Flutter` · `Cybersecurity` · `Ethical Hacking` · `System Design` · `Linux` · `DSA` · `Research` · `Hackathons`
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Srish-pathak&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" />
+</p>
 
 ---
 
+## 🛸 Ask Me About
+
 <p align="center">
-  <b>Got a wild idea in AI or security? Let's build it together ☕</b><br>
-  📫 <a href="mailto:pathaksrishti2208@gmail.com">pathaksrishti2208@gmail.com</a>
+  <code>AI/ML</code> · <code>LLMs & RAG</code> · <code>Agentic AI</code> · <code>React</code> · <code>Node.js</code> · <code>FastAPI</code> · <code>Flutter</code> · <code>Cybersecurity</code> · <code>Ethical Hacking</code> · <code>System Design</code> · <code>Linux</code> · <code>DSA</code> · <code>Research</code> · <code>Hackathons</code>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2a8,50:6c5ce7,100:302b63&height=100&section=footer" width="100%" alt=""/>
+<p align="center"><i>"Somewhere, something incredible is waiting to be known."</i> 🌠</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2a8,50:6c5ce7,100:0f0c29&height=120&section=footer" width="100%" alt=""/>
