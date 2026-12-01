@@ -1,7 +1,8 @@
 <p align="center">
   <img src="assets/banner.gif" alt="Srishti Pathak. AI, Full Stack, Cybersecurity." width="100%"/>
 </p>
-![Uploading image.png…]()
+<img width="800" height="260" alt="image" src="https://github.com/user-attachments/assets/630cd1c9-7505-4740-aa89-43fe19588874" />
+
 
 <p align="center">
   <a href="https://portfolio-plum-delta-49.vercel.app">Portfolio</a> &nbsp;·&nbsp;
