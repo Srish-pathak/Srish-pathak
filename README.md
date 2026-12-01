@@ -8,104 +8,119 @@
 
   <br/>
 
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:0F172A,50:0284C7,100:38BDF8&height=110&section=header&text=SRISHTI%20PATHAK&fontSize=34&fontColor=FFFFFF&fontAlignY=36&desc=R%26D%20Intern%20%40%20IIT%20BHU%20%E2%80%A2%20Patna%20%E2%80%A2%20AI%20%7C%20Full-Stack%20%7C%20Cybersecurity&descAlignY=62&descSize=14&animation=twinkling" width="100%" alt="Animated Header Wave" />
+
+  <br/>
+
   <a href="https://portfolio-plum-delta-49.vercel.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-LIVE-0B0F19?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SYSTEM-090D16?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/srishti-pathak-919a89311">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-NETWORK-090D16?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com/u/SrishtiPathak/">
-    <img src="https://img.shields.io/badge/LEETCODE-SOLVED-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LEETCODE-ALGORITHMS-090D16?style=for-the-badge&logo=leetcode&logoColor=F59E0B" alt="LeetCode" />
   </a>
   <a href="mailto:pathaksrishti2208@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-TRANSMIT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-DIRECT_COMMS-090D16?style=for-the-badge&logo=gmail&logoColor=F43F5E" alt="Email" />
   </a>
 
   <br/><br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&lines=R%26D+Intern+%40+IIT+BHU+%7C+Patna+Rooted;Architecting+Intelligent+%26+Resilient+Systems;Where+Generative+AI%2C+Full-Stack+%26+SecOps+Meet" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&lines=Turning+Late-Night+Shower+Thoughts+Into+Real+Systems;IIT+BHU+R%26D+Intern+%7C+Rooted+in+Patna;AI+%2B+Full-Stack+%2B+Offensive+%26+Defensive+Security" alt="Animated Typing Tagline" />
 
 </div>
 
 <br/>
 
-> `01` **BUILD** &nbsp;→&nbsp; `02` **BREAK** &nbsp;→&nbsp; `03` **HARDEN** &nbsp;→&nbsp; `04` **SHIP** &nbsp;→&nbsp; `while (alive) { iterate(); }`
+<div align="center">
+  <img src="https://img.shields.io/badge/01_BUILD-111827?style=for-the-badge&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/%E2%9E%A1%EF%B8%8F-transparent?style=flat" />
+  <img src="https://img.shields.io/badge/02_BREAK-111827?style=for-the-badge&logoColor=F43F5E" />
+  <img src="https://img.shields.io/badge/%E2%9E%A1%EF%B8%8F-transparent?style=flat" />
+  <img src="https://img.shields.io/badge/03_SECURE-111827?style=for-the-badge&logoColor=10B981" />
+  <img src="https://img.shields.io/badge/%E2%9E%A1%EF%B8%8F-transparent?style=flat" />
+  <img src="https://img.shields.io/badge/04_SHIP-111827?style=for-the-badge&logoColor=A855F7" />
+</div>
 
-I'm **Srishti Pathak**, an R&D Intern at **IIT BHU** from **Patna**. I take late-night shower thoughts and engineer them into high-craft software—operating right at the fault line where **applied AI**, **full-stack architecture**, and **offensive/defensive security** collide.
+<br/>
+
+Hey, I'm **Srishti** — an R&D Intern at **IIT BHU**, based in **Patna**. I build at the intersection of **AI**, **full-stack engineering**, and **cybersecurity**, taking rough midnight ideas and turning them into clean, resilient software.
 
 ---
 
-### 🚀 Active Missions
+### 🚀 Missions
 
 <!--
   Replace [bracketed] placeholders with real shipped work.
-  Lead with concrete outcomes, users, latency, or security impact where verified.
+  Lead with concrete outcomes, users, or security impact only if verified.
 -->
 
-| Sector | Mission | Outcome & Architecture | Stack |
-| :---: | :--- | :--- | :--- |
-| 🛰️ | **[Project Name]** | Enables **[target users]** to **[core capability]** with verifiable, source-grounded responses | `Python` `FastAPI` `RAG` |
-| 🪐 | **[Project Name]** | Delivers **[core workflow]** end-to-end with **[key metric or reliability outcome]** | `React` `Node.js` `MongoDB` |
-| 🔐 | **[Project Name]** | Audited **[target system]**, exposed **[key vulnerability class]**, and shipped **[mitigation]** | `Linux` `Docker` `SecOps` |
+| | Mission | What it does | Stack |
+|:-:|:--|:--|:--|
+| 🛰️ | **[Project Name]** | [Who it helps] can [do what], with cited, grounded answers | `Python` `FastAPI` `RAG` |
+| 🪐 | **[Project Name]** | [Who it helps] can [do what], shipped end to end | `React` `Node.js` `MongoDB` |
+| 🔐 | **[Project Name]** | Tested [what], found [what], built [fix] | `Linux` `Docker` |
 
 ---
 
-### 🔭 Research & Engineering Radar
+### 🔭 Currently Exploring
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🧠 LLMs & Grounded RAG</h4>
-      Post-training & fine-tuning, retrieval precision, hybrid search, citation verification, and evaluation pipelines.
+      <h3>🧠 LLMs & RAG</h3>
+      Fine-tuning, prompt engineering, and grounded retrieval pipelines that cite real sources.
     </td>
     <td width="50%" valign="top">
-      <h4>🤖 Agentic Systems</h4>
-      Multi-agent orchestration, tool-use guardrails, state machines, and autonomous task execution.
+      <h3>🤖 Agentic AI</h3>
+      Multi-agent orchestration, tool calling, and autonomous task workflows.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔐 Offensive & Defensive Security</h4>
-      Threat modeling, adversarial red-teaming, auth & API hardening, and security-by-design patterns.
+      <h3>🔐 Offensive Security</h3>
+      Threat modeling, red teaming, vulnerability testing, and secure-by-design architecture.
     </td>
     <td width="50%" valign="top">
-      <h4>☁️ Distributed & Cloud Systems</h4>
-      Containerization, reproducible builds, CI/CD pipelines, observability, and fault-tolerant services.
+      <h3>☁️ Systems</h3>
+      Containers, CI/CD automation, and scalable distributed architectures.
     </td>
   </tr>
 </table>
 
 ---
 
-### 🧰 Production & Lab Stack
+### 🧰 Toolkit
 
-**Languages**  
-`Python` `C++` `Java` `JavaScript` `TypeScript` `Dart`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,cpp,java,js,ts,dart,react,flutter,nodejs,fastapi,pytorch,mongodb,firebase,supabase,docker,linux,git&perline=9" alt="Tech Stack Icons" />
+</p>
 
-**Frontend, Mobile & Backend**  
-`React` `Flutter` `Node.js` `FastAPI`
-
-**AI, Data & Infrastructure**  
-`PyTorch` `MongoDB` `Firebase` `Supabase` `Docker` `Linux` `Git`
+<p align="center">
+  <code>Python</code> <code>C++</code> <code>Java</code> <code>JavaScript</code> <code>TypeScript</code> <code>Dart</code> <code>React</code> <code>Flutter</code> <code>Node.js</code> <code>FastAPI</code> <code>PyTorch</code> <code>MongoDB</code> <code>Firebase</code> <code>Supabase</code> <code>Docker</code> <code>Linux</code> <code>Git</code>
+</p>
 
 ---
 
-### 📊 Telemetry
+### ⚡ Live Activity & Contribution Pulse
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SrishtiPathak&show_icons=true&theme=tokyonight&hide_border=true&ring_color=38BDF8" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SrishtiPathak&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://streak-demolab.vercel.app/?user=SrishtiPathak&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SrishtiPathak&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="95%" />
 </div>
 
 ---
 
 <details>
-<summary><b>🔓 CLASSIFIED DOSSIER — Click to decrypt field notes</b></summary>
+<summary><b>🔓 Classified: click to decrypt</b></summary>
 <br/>
 
 ```text
->>> AUTHENTICATION VERIFIED: CLEARANCE LEVEL OMEGA <<<
+>>> ACCESS GRANTED <<<
 
-[02:14 IST] Bug #01: Discovered root cause of race condition. Genius moment.
-[02:47 IST] Bug #02: Realized I caused it in a PR three weeks ago. Humbling moment.
-[03:19 IST] Commit: "final fix fr fr" -> followed immediately by "okay actually this one". 🚀
+Fun fact #1: the best bugs are found at 2 AM.
+Fun fact #2: the worst bugs are also found at 2 AM.
+Fun fact #3: yes, I did say "one last commit".
+             It was not the last commit. 🚀
