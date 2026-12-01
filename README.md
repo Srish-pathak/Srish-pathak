@@ -1,8 +1,42 @@
-<h1 align="center">Srishti Pathak</h1>
+```text
+   ·    ˚   ✦      .       *     ·      ˚     ✧     .    *
+ ✧     .       ·     🛰️      .       ✦       ·     ˚      .
 
-<p align="center"><b>AI/ML Engineer &nbsp;·&nbsp; Full Stack Developer &nbsp;·&nbsp; Cybersecurity Researcher</b></p>
+███████╗██████╗ ██╗███████╗██╗  ██╗████████╗██╗
+██╔════╝██╔══██╗██║██╔════╝██║  ██║╚══██╔══╝██║
+███████╗██████╔╝██║███████╗███████║   ██║   ██║
+╚════██║██╔══██╗██║╚════██║██╔══██║   ██║   ██║
+███████║██║  ██║██║███████║██║  ██║   ██║   ██║
+╚══════╝╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝   ╚═╝   ╚═╝
 
-<p align="center">R&D Intern @ IIT BHU &nbsp;·&nbsp; Patna, India</p>
+██████╗  █████╗ ████████╗██╗  ██╗ █████╗ ██╗  ██╗
+██╔══██╗██╔══██╗╚══██╔══╝██║  ██║██╔══██╗██║ ██╔╝
+██████╔╝███████║   ██║   ███████║███████║█████╔╝
+██╔═══╝ ██╔══██║   ██║   ██╔══██║██╔══██║██╔═██╗
+██║     ██║  ██║   ██║   ██║  ██║██║  ██║██║  ██╗
+╚═╝     ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
+
+ ✦    .     ·      ˚    *       ✧      .     ·     ✦    ˚
+```
+
+<p align="center">
+  <b>AI</b> &nbsp;✦&nbsp; <b>FULL STACK</b> &nbsp;✦&nbsp; <b>CYBERSECURITY</b>
+  <br>
+  <sub>R&D Intern @ IIT BHU &nbsp;·&nbsp; Patna, India</sub>
+</p>
+
+```text
+$ ./launch --mission srishti
+
+  [✔] neural nets .............. online
+  [✔] full-stack engines ....... online
+  [✔] red-team shields ......... online
+  [✔] caffeine reserves ........ critical ☕
+
+  T-minus 3 ... 2 ... 1 ...
+
+  🚀 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✦  LIFTOFF
+```
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=00D2A8&center=true&vCenter=true&width=700&height=40&lines=Building+intelligent+systems+%F0%9F%A4%96;Breaking+them+ethically+%F0%9F%95%B5%EF%B8%8F%E2%80%8D%E2%99%80%EF%B8%8F;Securing+them+for+good+%F0%9F%94%90;Best+ideas+arrive+at+2+AM+%F0%9F%8C%99;Houston%2C+we+have+a+commit+%F0%9F%9A%80" alt="typing" />
@@ -237,4 +271,3 @@ Fun fact #3: yes, I did say "one last commit".
 <p align="center">
   <i>"Somewhere, something incredible is waiting to be known."</i> 🌠
 </p>
-
