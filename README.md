@@ -7,8 +7,7 @@
 </p>
 
 <p align="center">
-  Research & Development Intern at IIT BHU<br>
-  <sub>Patna, India</sub>
+  I build AI systems that are useful, then make them hard to break.
 </p>
 
 <p align="center">
@@ -22,19 +21,19 @@
 
 ---
 
-<br>
+## Now
 
-I build intelligent systems, then try to break them, then make them safe.
-My work sits where AI, full-stack engineering and security meet: products that are
-considered, polished and hard to compromise.
+- Research & Development Intern at **IIT BHU**, working on [one line about your focus: e.g. LLM evaluation, RAG pipelines, secure AI]
+- Going deeper on **agentic systems** and **offensive security**
+- Open to research collaborations, full-stack builds and security reviews
 
 <br>
 
 ## Selected Work
 
 <!--
-  Placeholders: replace names, descriptions and links with real projects.
-  Add figures (users, accuracy, placements) only if they are true.
+  Replace every [bracket] with something real. Lead each description with the outcome,
+  not the tools. Add figures (users, accuracy, placements) only if they are true.
 -->
 
 <table>
@@ -44,11 +43,11 @@ considered, polished and hard to compromise.
 **[Project Name]**
 <br><sub>AI · RAG</sub>
 <br><br>
-Retrieval-augmented assistant that answers from [your data source] with cited, grounded responses.
+[Who it helps] can [do what] in [how fast / how well], using retrieval over [data source] with cited answers.
 <br><br>
 <sub>Python · FastAPI · LLMs</sub>
 <br>
-[View project →](https://github.com/Srish-pathak/REPO-NAME)
+[Code →](https://github.com/Srish-pathak/REPO-NAME) · [Demo →](https://example.com)
 
 </td>
 <td width="33%" valign="top">
@@ -56,11 +55,11 @@ Retrieval-augmented assistant that answers from [your data source] with cited, g
 **[Project Name]**
 <br><sub>Full Stack</sub>
 <br><br>
-[What the app does and who it is for], built end to end with auth, an API and a responsive interface.
+[Who it helps] can [do what], with auth, a REST API and a responsive interface, shipped end to end.
 <br><br>
 <sub>React · Node.js · MongoDB</sub>
 <br>
-[View project →](https://github.com/Srish-pathak/REPO-NAME)
+[Code →](https://github.com/Srish-pathak/REPO-NAME) · [Demo →](https://example.com)
 
 </td>
 <td width="33%" valign="top">
@@ -68,11 +67,11 @@ Retrieval-augmented assistant that answers from [your data source] with cited, g
 **[Project Name]**
 <br><sub>Security</sub>
 <br><br>
-[Tool, lab or audit]: what was tested, what was found or built, and how it was hardened.
+Tested [what] and found [what]; built [fix or tool] to close the gap.
 <br><br>
 <sub>Linux · Docker · Red teaming</sub>
 <br>
-[View project →](https://github.com/Srish-pathak/REPO-NAME)
+[Code →](https://github.com/Srish-pathak/REPO-NAME) · [Write-up →](https://example.com)
 
 </td>
 </tr>
@@ -80,21 +79,21 @@ Retrieval-augmented assistant that answers from [your data source] with cited, g
 
 <br>
 
-## Focus
+## How I work
 
 | | |
 |:--|:--|
-| **LLMs & RAG** | Fine-tuning, prompt engineering, grounded retrieval |
-| **Agentic AI** | Multi-agent and autonomous workflows |
-| **Offensive security** | Threat modelling, red teaming, secure design |
-| **Systems & cloud** | Containers, CI/CD, distributed architecture |
+| **Build** | Ship the simplest version that works, then harden it |
+| **Break** | Threat-model early; assume every input is hostile |
+| **Secure** | Treat safety as a feature of the design, not a patch |
+| **Learn** | Read papers and source, write down what I find |
 
 <br>
 
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,ts,react,nodejs,fastapi,flutter,pytorch,mongodb,docker,linux,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,ts,react,nodejs,fastapi,flutter,pytorch,mongodb,docker,linux,git" />
 </p>
 
 <br>
@@ -102,8 +101,14 @@ Retrieval-augmented assistant that answers from [your data source] with cited, g
 ## Activity
 
 <p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Srish-pathak&show_icons=true&theme=transparent&hide_border=true&title_color=8b8b9a&icon_color=8b8b9a&text_color=8b8b9a" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srish-pathak&layout=compact&theme=transparent&hide_border=true&title_color=8b8b9a&text_color=8b8b9a" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Srish-pathak&show_icons=true&theme=transparent&hide_border=true&title_color=a0a0b0&icon_color=a0a0b0&text_color=a0a0b0">
+    <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Srish-pathak&show_icons=true&theme=transparent&hide_border=true&title_color=555566&icon_color=555566&text_color=555566">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Srish-pathak&layout=compact&theme=transparent&hide_border=true&title_color=a0a0b0&text_color=a0a0b0">
+    <img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srish-pathak&layout=compact&theme=transparent&hide_border=true&title_color=555566&text_color=555566">
+  </picture>
 </p>
 
 <br>
@@ -111,5 +116,5 @@ Retrieval-augmented assistant that answers from [your data source] with cited, g
 ---
 
 <p align="center">
-  <sub>Open to AI and ML research, full-stack builds and security reviews.</sub>
+  <sub>Best ideas arrive at 2 AM. The commits follow.</sub>
 </p>
