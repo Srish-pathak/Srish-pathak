@@ -7,9 +7,6 @@
   <img width="800" height="260" alt="Srishti Pathak Header Graphic" src="https://github.com/user-attachments/assets/630cd1c9-7505-4740-aa89-43fe19588874" />
 
   <br/>
-
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:0F172A,50:0284C7,100:38BDF8&height=110&section=header&text=SRISHTI%20PATHAK&fontSize=34&fontColor=FFFFFF&fontAlignY=36&desc=R%26D%20Intern%20%40%20IIT%20BHU%20%E2%80%A2%20Patna%20%E2%80%A2%20AI%20%7C%20Full-Stack%20%7C%20Cybersecurity&descAlignY=62&descSize=14&animation=twinkling" width="100%" alt="Animated Header Wave" />
-
   <br/>
 
   <a href="https://portfolio-plum-delta-49.vercel.app">
