@@ -1,14 +1,18 @@
-<br>
-
-<h1 align="center">Srishti Pathak</h1>
+<h1 align="center">SECURITY AUDIT REPORT</h1>
 
 <p align="center">
-  <sub>AI &nbsp;·&nbsp; FULL STACK &nbsp;·&nbsp; CYBERSECURITY</sub>
+  <sub>SUBJECT: SRISHTI PATHAK &nbsp;·&nbsp; CLEARANCE: PUBLIC &nbsp;·&nbsp; STATUS: ACTIVELY SHIPPING</sub>
 </p>
 
-<p align="center">
-  I build AI systems that are useful, then make them hard to break.
-</p>
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  TARGET        srishti.exe                                   │
+│  ROLE          R&D Intern, IIT BHU                           │
+│  SURFACE       AI · Full Stack · Cybersecurity               │
+│  LOCATION      Patna, India                                  │
+│  VERDICT       Builds it, breaks it, then hardens it         │
+└──────────────────────────────────────────────────────────────┘
+```
 
 <p align="center">
   <a href="https://portfolio-plum-delta-49.vercel.app">Portfolio</a> &nbsp;·&nbsp;
@@ -17,104 +21,119 @@
   <a href="https://leetcode.com/u/SrishtiPathak/">LeetCode</a>
 </p>
 
-<br>
+---
+
+## 1. Executive Summary
+
+The subject works where AI, full-stack engineering and security collide.
+Typical output: products that are smart, polished and difficult to compromise.
+No critical weaknesses found in the work. Several found in the sleep schedule.
 
 ---
 
-## Now
+## 2. Findings
 
-- Research & Development Intern at **IIT BHU**, working on [one line about your focus: e.g. LLM evaluation, RAG pipelines, secure AI]
-- Going deeper on **agentic systems** and **offensive security**
-- Open to research collaborations, full-stack builds and security reviews
+| ID | Finding | Severity | Status |
+|:--|:--|:--|:--|
+| F-01 | Cannot stop starting new projects | **High** | Unpatched |
+| F-02 | Peak productivity at 2:00 AM | **Medium** | Accepted risk |
+| F-03 | Says "one last commit" and means it, briefly | **Medium** | Recurring |
+| F-04 | Treats every input as hostile, including her own code | **Low** | Working as intended |
+| F-05 | Dependency on chai | **Info** | Mitigated daily |
 
-<br>
+---
 
-## Selected Work
+## 3. Evidence
 
 <!--
-  Replace every [bracket] with something real. Lead each description with the outcome,
-  not the tools. Add figures (users, accuracy, placements) only if they are true.
+  Replace each [bracket] with something real. Lead with the outcome, not the tools.
+  Add figures (users, accuracy, placements) only if they are true.
 -->
 
-<table>
-<tr>
-<td width="33%" valign="top">
+```text
+EXHIBIT A ── [Project Name]                         domain: AI / RAG
+  Impact   [Who it helps] can [do what], with cited, grounded answers
+  Method   retrieval over [data source]
+  Stack    Python · FastAPI · LLMs
+  Source   https://github.com/Srish-pathak/REPO-NAME
 
-**[Project Name]**
-<br><sub>AI · RAG</sub>
-<br><br>
-[Who it helps] can [do what] in [how fast / how well], using retrieval over [data source] with cited answers.
-<br><br>
-<sub>Python · FastAPI · LLMs</sub>
-<br>
-[Code →](https://github.com/Srish-pathak/REPO-NAME) · [Demo →](https://example.com)
+EXHIBIT B ── [Project Name]                         domain: Full Stack
+  Impact   [Who it helps] can [do what], shipped end to end
+  Method   auth, REST API, responsive interface
+  Stack    React · Node.js · MongoDB
+  Source   https://github.com/Srish-pathak/REPO-NAME
 
-</td>
-<td width="33%" valign="top">
+EXHIBIT C ── [Project Name]                         domain: Security
+  Impact   tested [what], found [what], built [fix] to close the gap
+  Method   threat modelling, red teaming
+  Stack    Linux · Docker
+  Source   https://github.com/Srish-pathak/REPO-NAME
+```
 
-**[Project Name]**
-<br><sub>Full Stack</sub>
-<br><br>
-[Who it helps] can [do what], with auth, a REST API and a responsive interface, shipped end to end.
-<br><br>
-<sub>React · Node.js · MongoDB</sub>
-<br>
-[Code →](https://github.com/Srish-pathak/REPO-NAME) · [Demo →](https://example.com)
+---
 
-</td>
-<td width="33%" valign="top">
+## 4. Methodology
 
-**[Project Name]**
-<br><sub>Security</sub>
-<br><br>
-Tested [what] and found [what]; built [fix or tool] to close the gap.
-<br><br>
-<sub>Linux · Docker · Red teaming</sub>
-<br>
-[Code →](https://github.com/Srish-pathak/REPO-NAME) · [Write-up →](https://example.com)
+```text
+   ┌─────────┐      ┌─────────┐      ┌─────────┐
+   │  BUILD  │ ───► │  BREAK  │ ───► │ SECURE  │
+   └─────────┘      └─────────┘      └────┬────┘
+        ▲                                 │
+        │          ┌─────────┐            │
+        └───────── │  SHIP   │ ◄──────────┘
+                   └─────────┘
+```
 
-</td>
-</tr>
-</table>
+Assume every input is hostile. Ship the simplest thing that works, then harden it.
+Treat safety as part of the design, not a patch added later.
 
-<br>
+---
 
-## How I work
-
-| | |
-|:--|:--|
-| **Build** | Ship the simplest version that works, then harden it |
-| **Break** | Threat-model early; assume every input is hostile |
-| **Secure** | Treat safety as a feature of the design, not a patch |
-| **Learn** | Read papers and source, write down what I find |
-
-<br>
-
-## Stack
+## 5. Tooling
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,cpp,ts,react,nodejs,fastapi,flutter,pytorch,mongodb,docker,linux,git" />
 </p>
 
+---
+
+## 6. Open Investigations
+
+```text
+[ ] LLMs ─────────── architecture, fine-tuning, prompt engineering
+[ ] RAG ──────────── grounded, context-aware systems
+[ ] Agentic AI ───── multi-agent, autonomous workflows
+[ ] Offensive sec ── threat modelling, red teaming, secure design
+[ ] Systems ──────── containers, CI/CD, distributed architecture
+```
+
+---
+
+## 7. Remediation Plan
+
+```text
+short term   ship better AI products
+mid term     go deep on offensive security
+long term    build safe, trustworthy AI
+```
+
+Open to research collaborations, full-stack builds, security reviews and hackathons at unreasonable hours.
+
+<details>
+<summary>Appendix: sealed</summary>
 <br>
 
-## Activity
+```text
+ACCESS GRANTED
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Srish-pathak&show_icons=true&theme=transparent&hide_border=true&title_color=a0a0b0&icon_color=a0a0b0&text_color=a0a0b0">
-    <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Srish-pathak&show_icons=true&theme=transparent&hide_border=true&title_color=555566&icon_color=555566&text_color=555566">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Srish-pathak&layout=compact&theme=transparent&hide_border=true&title_color=a0a0b0&text_color=a0a0b0">
-    <img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srish-pathak&layout=compact&theme=transparent&hide_border=true&title_color=555566&text_color=555566">
-  </picture>
-</p>
+Finding F-03 expanded: the commit message read "final", then "final v2",
+then "final v2 actually final". The repository was not consulted.
+```
 
-<br>
+</details>
 
 ---
 
 <p align="center">
-  <sub>Best ideas arrive at 2 AM. The commits follow.</sub>
+  <sub>END OF REPORT &nbsp;·&nbsp; Somewhere, something incredible is waiting to be known.</sub>
 </p>
