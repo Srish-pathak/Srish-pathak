@@ -1,17 +1,17 @@
-<h1 align="center">SECURITY AUDIT REPORT</h1>
+<h1 align="center">SRISHTI PATHAK</h1>
 
 <p align="center">
-  <sub>SUBJECT: SRISHTI PATHAK &nbsp;·&nbsp; CLEARANCE: PUBLIC &nbsp;·&nbsp; STATUS: ACTIVELY SHIPPING</sub>
+  <sub>CHARACTER SHEET &nbsp;·&nbsp; CLASS: AI ENGINEER &nbsp;·&nbsp; SUBCLASS: RED TEAMER</sub>
 </p>
 
 ```text
-┌──────────────────────────────────────────────────────────────┐
-│  TARGET        srishti.exe                                   │
-│  ROLE          R&D Intern, IIT BHU                           │
-│  SURFACE       AI · Full Stack · Cybersecurity               │
-│  LOCATION      Patna, India                                  │
-│  VERDICT       Builds it, breaks it, then hardens it         │
-└──────────────────────────────────────────────────────────────┘
+╔══════════════════════════════════════════════════════════════╗
+║  NAME      Srishti Pathak                     LEVEL  R&D     ║
+║  GUILD     IIT BHU                            HOME   Patna   ║
+║  ALIGNMENT Chaotic Good (ships at 2 AM, breaks things          ║
+║            only to fix them)                                 ║
+║  MOTTO     Build it. Break it. Secure it. Ship it.           ║
+╚══════════════════════════════════════════════════════════════╝
 ```
 
 <p align="center">
@@ -23,73 +23,64 @@
 
 ---
 
-## 1. Executive Summary
+## Attributes
 
-The subject works where AI, full-stack engineering and security collide.
-Typical output: products that are smart, polished and difficult to compromise.
-No critical weaknesses found in the work. Several found in the sleep schedule.
+```text
+ INTELLIGENCE   ████████████  LLMs, RAG, agents
+ DEXTERITY      ███████████░  full-stack, ships fast
+ STEALTH        ██████████░░  offensive security
+ WISDOM         █████████░░░  system design
+ ENDURANCE      ████████████  2 AM debugging
+ CHAI           ████████████  never depleted
+```
 
----
-
-## 2. Findings
-
-| ID | Finding | Severity | Status |
-|:--|:--|:--|:--|
-| F-01 | Cannot stop starting new projects | **High** | Unpatched |
-| F-02 | Peak productivity at 2:00 AM | **Medium** | Accepted risk |
-| F-03 | Says "one last commit" and means it, briefly | **Medium** | Recurring |
-| F-04 | Treats every input as hostile, including her own code | **Low** | Working as intended |
-| F-05 | Dependency on chai | **Info** | Mitigated daily |
+<sub>Self-assessed. Adjust to taste, or to honesty.</sub>
 
 ---
 
-## 3. Evidence
+## Skill Tree
+
+```text
+                         [ BUILD ]
+                        /         \
+              [ AI / ML ]         [ FULL STACK ]
+              /    |    \         /     |      \
+          LLMs   RAG   Agents  React  Node  FastAPI
+                         \         /
+                        [ SECURE ]
+                        /        \
+              Threat modelling   Red teaming
+```
+
+---
+
+## Quest Log
 
 <!--
-  Replace each [bracket] with something real. Lead with the outcome, not the tools.
+  Replace each [bracket] with something real. Lead with the outcome.
   Add figures (users, accuracy, placements) only if they are true.
 -->
 
 ```text
-EXHIBIT A ── [Project Name]                         domain: AI / RAG
-  Impact   [Who it helps] can [do what], with cited, grounded answers
-  Method   retrieval over [data source]
-  Stack    Python · FastAPI · LLMs
-  Source   https://github.com/Srish-pathak/REPO-NAME
+QUEST 01 ── [Project Name]                         [ AI / RAG ]
+  Objective   [Who it helps] can [do what], with cited, grounded answers
+  Gear        Python · FastAPI · LLMs
+  Reward      https://github.com/Srish-pathak/REPO-NAME
 
-EXHIBIT B ── [Project Name]                         domain: Full Stack
-  Impact   [Who it helps] can [do what], shipped end to end
-  Method   auth, REST API, responsive interface
-  Stack    React · Node.js · MongoDB
-  Source   https://github.com/Srish-pathak/REPO-NAME
+QUEST 02 ── [Project Name]                         [ FULL STACK ]
+  Objective   [Who it helps] can [do what], shipped end to end
+  Gear        React · Node.js · MongoDB
+  Reward      https://github.com/Srish-pathak/REPO-NAME
 
-EXHIBIT C ── [Project Name]                         domain: Security
-  Impact   tested [what], found [what], built [fix] to close the gap
-  Method   threat modelling, red teaming
-  Stack    Linux · Docker
-  Source   https://github.com/Srish-pathak/REPO-NAME
+QUEST 03 ── [Project Name]                         [ SECURITY ]
+  Objective   tested [what], found [what], built [fix]
+  Gear        Linux · Docker
+  Reward      https://github.com/Srish-pathak/REPO-NAME
 ```
 
 ---
 
-## 4. Methodology
-
-```text
-   ┌─────────┐      ┌─────────┐      ┌─────────┐
-   │  BUILD  │ ───► │  BREAK  │ ───► │ SECURE  │
-   └─────────┘      └─────────┘      └────┬────┘
-        ▲                                 │
-        │          ┌─────────┐            │
-        └───────── │  SHIP   │ ◄──────────┘
-                   └─────────┘
-```
-
-Assume every input is hostile. Ship the simplest thing that works, then harden it.
-Treat safety as part of the design, not a patch added later.
-
----
-
-## 5. Tooling
+## Inventory
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,cpp,ts,react,nodejs,fastapi,flutter,pytorch,mongodb,docker,linux,git" />
@@ -97,19 +88,24 @@ Treat safety as part of the design, not a patch added later.
 
 ---
 
-## 6. Open Investigations
+## Active Buffs
 
 ```text
-[ ] LLMs ─────────── architecture, fine-tuning, prompt engineering
-[ ] RAG ──────────── grounded, context-aware systems
-[ ] Agentic AI ───── multi-agent, autonomous workflows
-[ ] Offensive sec ── threat modelling, red teaming, secure design
-[ ] Systems ──────── containers, CI/CD, distributed architecture
++ Peak performance after midnight
++ Edge-case vision: sees the input nobody planned for
++ Resistance to "it works on my machine"
+```
+
+## Debuffs
+
+```text
+- "One last commit" (does not work)
+- Starts three side quests before finishing one
 ```
 
 ---
 
-## 7. Remediation Plan
+## Next Level
 
 ```text
 short term   ship better AI products
@@ -117,17 +113,17 @@ mid term     go deep on offensive security
 long term    build safe, trustworthy AI
 ```
 
-Open to research collaborations, full-stack builds, security reviews and hackathons at unreasonable hours.
+Party slots open for research collaborations, full-stack builds, security reviews and hackathons at unreasonable hours.
 
 <details>
-<summary>Appendix: sealed</summary>
+<summary>Secret room</summary>
 <br>
 
 ```text
-ACCESS GRANTED
+YOU FOUND A HIDDEN CHEST
 
-Finding F-03 expanded: the commit message read "final", then "final v2",
-then "final v2 actually final". The repository was not consulted.
+The best bugs are found at 2 AM.
+The worst bugs are also found at 2 AM.
 ```
 
 </details>
@@ -135,5 +131,5 @@ then "final v2 actually final". The repository was not consulted.
 ---
 
 <p align="center">
-  <sub>END OF REPORT &nbsp;·&nbsp; Somewhere, something incredible is waiting to be known.</sub>
+  <sub>Somewhere, something incredible is waiting to be known.</sub>
 </p>
