@@ -2,12 +2,6 @@
 
   <img src="assets/banner.gif" alt="Srishti Pathak — AI, Full Stack & Cybersecurity" width="100%" />
 
-  <br/>
-
-  <img width="800" height="260" alt="Srishti Pathak Header Graphic" src="https://github.com/user-attachments/assets/630cd1c9-7505-4740-aa89-43fe19588874" />
-
-  <br/>
-  <br/>
 
   <a href="https://portfolio-plum-delta-49.vercel.app">
     <img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SYSTEM-090D16?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
