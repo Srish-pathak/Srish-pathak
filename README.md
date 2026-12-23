@@ -103,5 +103,3 @@ Fun fact #2: the worst bugs are also found at 2 AM.
 Fun fact #3: yes, I did say "one last commit".
              It was not the last commit. 🚀
 
-
-             <div align="center">
