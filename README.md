@@ -100,6 +100,3 @@ Fun fact #3:  Yes, I did say "one last commit".
 
 **[Let's build it together →](mailto:pathaksrishti2208@gmail.com)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:A855F7&height=110&section=footer" alt="" width="100%" />
-
-</div>
