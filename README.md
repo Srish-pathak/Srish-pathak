@@ -76,7 +76,7 @@ flowchart LR
 ---
 
 <details>
-<summary><b>🔓 Classified: click to decrypt</b></summary>
+<summary><b>🔓Classified: click to decrypt</b></summary>
 <br/>
 
 ```text
