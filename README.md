@@ -15,7 +15,7 @@
 
 ### 👩‍💻 `$ whoami`
 
-Hey, I'm **Srishti**, an R&D Intern at **IIT BHU**, based in **Patna**. I don't like to stop at *learning* a concept. I turn it into something real, ship it, and move to the next challenge. I work where **AI**, **full-stack engineering** and **cybersecurity** meet.
+I don't like to stop at *learning* a concept. I turn it into something real, ship it, and move to the next challenge. I work where **AI**, **full-stack engineering** and **cybersecurity** meet.
 
 ```python
 srishti = {
