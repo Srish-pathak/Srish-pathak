@@ -15,7 +15,7 @@
 
 ### 👩‍💻 `$ whoami`
 
-I don't like to stop at *learning* a concept. I turn it into something real, ship it, and move to the next challenge. I work where **AI**, **full-stack engineering** and **cybersecurity** meet.
+I believe learning means little without creation. I turn concepts into working solutions, ideas into shipped projects, and challenges into opportunities to grow. At the intersection of AI, full-stack engineering, and cybersecurity, I'm driven to build technology that doesn't just work, but matters.
 
 ```python
 srishti = {
