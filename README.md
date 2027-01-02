@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.gif" alt="Srishti Pathak" width="100%" />
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Learn+fast%2C+ship+faster+%F0%9F%9A%80;Turning+late-night+ideas+into+real+systems;R%26D+Intern+%40+IIT+BHU+%7C+Rooted+in+Patna;AI+%2B+Full-Stack+%2B+Cybersecurity" alt="Learn fast, ship faster. R&D Intern at IIT BHU. AI, full-stack and cybersecurity." />
 
 <a href="https://portfolio-plum-delta-49.vercel.app"><img src="https://img.shields.io/badge/Portfolio-090D16?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
